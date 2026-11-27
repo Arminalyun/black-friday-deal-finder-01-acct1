@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deal Verdict — Black Friday Deal Finder 2026</title>
+<meta name="description" content="38 Black Friday deals checked by hand on 27 Nov 2026. Real prices, real store links, and an honest verdict on each one.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/">
+    <span class="brand-mark" aria-hidden="true">DV</span>
+    <span class="brand-text">
+      <span class="brand-name">DEAL VERDICT</span>
+      <span class="brand-sub">Black Friday 2026 · every price checked by hand</span>
+    </span>
+  </a>
+  <p class="topbar-note">All 38 deals verified 27 Nov 2026 (UTC). No invented prices — each card shows when and where it was checked.</p>
+</header>
+
+<section class="toolbar" aria-label="Find deals">
+  <div class="toolbar-row">
+    <label class="search-box">
+      <span class="visually-hidden">Search deals</span>
+      <input id="search" type="search" placeholder="Search a product or store…" autocomplete="off">
+    </label>
+    <label class="select-box">Store
+      <select id="store-filter"></select>
+    </label>
+    <label class="select-box">Min. discount
+      <select id="min-filter">
+        <option value="0">Any</option>
+        <option value="25">25% off or more</option>
+        <option value="50">50% off or more</option>
+        <option value="75">75% off or more</option>
+      </select>
+    </label>
+    <label class="select-box">Sort
+      <select id="sort-filter">
+        <option value="discount">Biggest discount</option>
+        <option value="score">Best verdict score</option>
+        <option value="saving">Biggest saving ($)</option>
+        <option value="price-asc">Lowest price</option>
+        <option value="price-desc">Highest price</option>
+        <option value="name">Name A–Z</option>
+      </select>
+    </label>
+  </div>
+  <div class="chips" id="chips" role="group" aria-label="Category"></div>
+</section>
+
+<section class="stats" id="stats" aria-label="Deal summary"></section>
+
+<main id="view" aria-live="polite"></main>
+
+<footer class="footer">
+  <p><strong>How this list was built.</strong> Each deal was checked on its store page (or the Steam store API) on 27 Nov 2026 and re-checked the same day when a price moved. Two deals from the morning shortlist did not survive the check — an expired Adobe sale and a monitor whose store price no longer matched — and were replaced. Software prices are first-year prices and are labelled as such. Prices move fast on Black Friday; the check time on each card is the time it was true.</p>
+  <p class="footer-small">Deal Verdict is an independent list. Store links go to the store; this site earns nothing from clicks.</p>
+</footer>
+
+<script type="module" src="./main.js"></script>
+</body>
+</html>
